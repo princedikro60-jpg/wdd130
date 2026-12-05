@@ -1,94 +1,127 @@
-<main>
-    <h1>Contact White Water Rafting</h1>
+<!DOCTYPE html>
+<html lang="en-US">
 
-    <section class="contact-info">
-        <h2>Company Information</h2>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact White Water Rafting for trip reservations, questions, and adventure information.">
+    <meta name="author" content="Your Name">
+    <title>Contact Us | White Water Rafting</title>
 
-        <p><strong>Address:</strong> 123 River Adventure Road, Idaho Falls, ID 83402</p>
-        <p><strong>Phone:</strong> (208) 555-1234</p>
-        <p><strong>Email:</strong> info@whitewaterrafting.com</p>
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
 
-        <iframe src="https://www.google.com/maps/embed?pb=" title="Company Location" loading="lazy" allowfullscreen>
-        </iframe>
-    </section>
+<body>
 
-    <section class="employees">
-        <h2>Meet Our Team</h2>
+    <header>
+        <img src="images/logo.jpg" alt="White Water Rafting Logo">
 
-        <div class="employee-gallery">
-            <figure>
-                <img src="images/guide1.webp" alt="Sarah Johnson River Guide">
-                <figcaption>Sarah Johnson - Lead River Guide</figcaption>
-            </figure>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="trips.html">Trips</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
 
-            <figure>
-                <img src="images/guide2.png" alt="Michael Brown Operations Manager">
-                <figcaption>Michael Brown - Operations Manager</figcaption>
-            </figure>
+    <main>
+        <h1>Contact Us</h1>
 
-            <figure>
-                <img src="images/guide3.jpg" alt="Prince Lord Dikro Customer Service Representative">
-                <figcaption>Prince Lord Dikro - Customer Service Representative</figcaption>
-            </figure>
-        </div>
-    </section>
+        <section class="contact-info">
+            <h2>Company Information</h2>
 
-    <section class="contact-form">
-        <h2>Send Us a Message</h2>
+            <p><strong>Address:</strong> 123 River Adventure Road, Idaho Falls, ID 83402</p>
+            <p><strong>Phone:</strong> (208) 555-1234</p>
+            <p><strong>Email:</strong> info@whitewaterrafting.com</p>
 
-        <form>
-            <label for="fullname">Name</label>
-            <input type="text" id="fullname" name="fullname" required>
+            <iframe src="https://www.google.com/maps/embed?pb=" loading="lazy" allowfullscreen title="Company Location">
+            </iframe>
+        </section>
 
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" required>
+        <section class="employees">
+            <h2>Meet Our Team</h2>
 
-            <p>Purpose of Message</p>
+            <div class="employee-gallery">
 
-            <input type="radio" id="general-inquiry" name="purpose" value="general-inquiry" checked>
-            <label for="general-inquiry">General Inquiry</label>
+                <figure>
+                    <img src="images/guide1.webp" alt="Sarah Johnson River Guide">
+                    <figcaption>Sarah Johnson - Lead River Guide</figcaption>
+                </figure>
 
-            <input type="radio" id="reservation-question" name="purpose" value="reservation-question">
-            <label for="reservation-question">Reservation Question</label>
+                <figure>
+                    <img src="images/guide2.png" alt="Michael Brown Operations Manager">
+                    <figcaption>Michael Brown - Operations Manager</figcaption>
+                </figure>
 
-            <input type="radio" id="website-suggestion" name="purpose" value="website-suggestion">
-            <label for="website-suggestion">Website Suggestion</label>
+                <figure>
+                    <img src="images/guide3.jpg" alt="Emily Davis Customer Service Representative">
+                    <figcaption>Prince Lord Dikro - Customer Service Representative</figcaption>
+                </figure>
 
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="6"></textarea>
+            </div>
+        </section>
 
-            <input type="checkbox" id="newsletter" name="newsletter">
-            <label for="newsletter">
-                Please subscribe me to the monthly newsletter
-            </label>
+        <section class="contact-form">
+            <h2>Send Us a Message</h2>
 
-            <button type="submit">Send Message</button>
-        </form>
-    </section>
+            <form>
 
-    <section class="wireframe">
-        <h2>Contact Page Wireframe</h2>
+                <label for="fullname">Name</label>
+                <input type="text" id="fullname" name="fullname" required>
 
-        <a href="images/contact-wireframe.png">
-            <img src="images/contact-wireframe.png" alt="Contact Page Wireframe">
-        </a>
-    </section>
-</main>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
 
-<footer>
-    <p>&copy; 2026 White Water Rafting | Prince Dikro</p>
+                <p>Purpose of Message</p>
 
-    <nav class="socialmedia">
-        <a href="https://facebook.com">
-            <img src="images/facebook.png" alt="Facebook">
-        </a>
+                <label>
+                    <input type="radio" name="purpose" value="general-inquiry" checked>
+                    General Inquiry
+                </label>
 
-        <a href="https://instagram.com">
-            <img src="images/instagram.png" alt="Instagram">
-        </a>
+                <label>
+                    <input type="radio" name="purpose" value="reservation-question">
+                    Reservation Question
+                </label>
 
-        <a href="https://twitter.com">
-            <img src="images/twitter.png" alt="Twitter">
-        </a>
-    </nav>
-</footer>
+                <label>
+                    <input type="radio" name="purpose" value="website-suggestion">
+                    Website Suggestion
+                </label>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6"></textarea>
+
+                <label class="checkbox">
+                    <input type="checkbox" name="newsletter">
+                    Please subscribe me to the monthly newsletter
+                </label>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 White Water Rafting | Prince Dikro</p>
+
+        <nav class="sociallinks">
+            <a href="https://facebook.com">
+                <img src="images/facebook.png" alt="Facebook">
+            </a>
+
+            <a href="https://instagram.com">
+                <img src="images/pinterest.png" alt="pinterest">
+            </a>
+
+            <a href="https://twitter.com">
+                <img src="images/twitter.png" alt="Twitter">
+            </a>
+        </nav>
+    </footer>
+
+</body>
+
+</html>
